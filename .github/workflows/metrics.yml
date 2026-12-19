@@ -19,10 +19,11 @@ jobs:
           user: gxnikhil
           config_timezone: Asia/Kolkata
           config_padding: 0, 30 + 15%
-          repositories_featured: gxnikhil/CodeWithNikhil, gxnikhil/daily-log
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_streak: yes
           plugin_habits: yes
+          plugin_repositories: yes
+          plugin_repositories_featured: gxnikhil/CodeWithNikhil, gxnikhil/daily-log
