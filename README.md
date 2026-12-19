@@ -1,9 +1,7 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/gxnikhil"><img src="https://github-readme-stats.vercel.app/api?username=gxnikhil&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" width="100%" /></a>
-      <a href="https://github.com/gxnikhil"><img src="https://nirzak-streak-stats.vercel.app/?user=gxnikhil&theme=great-gatsby&hide_border=true" alt="GitHub Streak" width="100%" /></a>
-      <a href="https://github.com/gxnikhil"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gxnikhil&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" width="100%" /></a>
+      <img src="github-metrics.svg" alt="Metrics" width="100%" />
     </td>
     <td width="50%" valign="top">
       <div align="center">
