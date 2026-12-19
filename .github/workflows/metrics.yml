@@ -18,7 +18,8 @@ jobs:
           filename: github-metrics.svg
           user: gxnikhil
           config_timezone: Asia/Kolkata
-          config_padding: 0, 10 + 8%
+          config_padding: 0, 30 + 15%
+          repositories_featured: gxnikhil/CodeWithNikhil, gxnikhil/daily-log
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           plugin_languages: yes
