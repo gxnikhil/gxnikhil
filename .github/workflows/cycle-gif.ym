@@ -1,0 +1,31 @@
+name: Cycle README gif
+
+on:
+  schedule: [{cron: "30 0 * * *"}]   # roz 6:00 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick gif of the day
+        run: |
+          mapfile -t GIFS < <(ls *.gif | sort)
+          COUNT=${#GIFS[@]}
+          [ "$COUNT" -gt 0 ] || exit 0
+          INDEX=$(( $(date +%s) / 86400 % COUNT ))
+          NEW="${GIFS[$INDEX]}"
+          sed -i -E 's#src="[^"]+\.gif"#src="'"$NEW"'"#' README.md
+
+      - name: Commit
+        run: |
+          git config user.name "gxnikhil"
+          git config user.email "208275133+gxnikhil@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: cycle README gif"
+          git push
