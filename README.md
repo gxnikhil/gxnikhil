@@ -5,7 +5,7 @@
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="jp-sky.gif" width="100%" alt="Aesthetic Scenery" style="padding: 20px;" />
+        <img src="rain.gif" width="100%" alt="Aesthetic Scenery" style="padding: 20px;" />
       </div>
       <br>
       <div align="left">
